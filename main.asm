@@ -6,7 +6,7 @@ db                                  0x7f, 'ELF'                                 
 ENTRY:
 ;   [UNUSED] File class byte index (64-bit objects)
 ;   [UNUSED] Data encoding byte index (2's complement, little endian)
-;   [UNUSED] File version byte index (Value must be EV_CURRENT)
+;   [UNUSED] File version byte index (Value must be Current version)
 ;   [UNUSED] OS ABI identification (UNIX System V ABI)
     mov                             al, 60                                                  ;   sys_exit
     ;   Exit code (rdi) is 0
