@@ -1,4 +1,4 @@
-#   Smallest ELF File on x64 Windows
+#   Smallest ELF File on x64 Linux
 
 This 114 bytes program will run SYS_Exit where exit code is 0
 
